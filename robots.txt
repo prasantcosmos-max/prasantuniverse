@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://prasantcosmos-max.github.io/prasantuniverse/sitemap.xml
